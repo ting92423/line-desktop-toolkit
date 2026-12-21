@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# 你的資料不要放進專案 / never commit your own data
+passphrase.bin
+*.db
+*.log
+sweep-log.txt
+out/
